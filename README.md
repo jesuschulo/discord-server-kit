@@ -123,6 +123,6 @@ MIT — see [LICENSE](LICENSE).
 
 - **Basic — 19 €** · **Pro — 39 €** · **Premium — 79 €**
 
-— **Jesús, Madrid (Spain)** · Contact: [CONTACT_LINK] <!-- TODO: replace with your contact link (Upwork, Fiverr, email…) -->
+— **Jesús, Madrid (Spain)** · Contact:[reformas1975romero@gmail.com](mailto:reformas1975romero@gmail.com)
 
-> 🇪🇸 ¿Quieres que te lo monte y personalice yo? Servidores de Discord completos por **19 / 39 / 79 €** — Jesús, Madrid. Contacto: [CONTACT_LINK]
+> 🇪🇸 ¿Quieres que te lo monte y personalice yo? Servidores de Discord completos por **19 / 39 / 79 €** — Jesús, Madrid. Contacto: [reformas1975romero@gmail.com](mailto:reformas1975romero@gmail.com)
