@@ -32,7 +32,7 @@ Discord Server Kit is a Python bot (built on [discord.py](https://discordpy.read
 **Requirements:** Python 3.10+ and a Discord account.
 
 ```bash
-git clone https://github.com/[USUARIO_GITHUB]/discord-server-kit.git
+git clone https://github.com/jesuschulo/discord-server-kit.git
 cd discord-server-kit
 python -m venv venv
 # Windows: venv\Scripts\activate   ·   Linux/macOS: source venv/bin/activate
