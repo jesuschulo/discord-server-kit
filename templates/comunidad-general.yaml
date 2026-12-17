@@ -1,0 +1,102 @@
+# Plantilla: Comunidad general / General community template
+name: "Comunidad General"
+description: "Servidor de comunidad de uso general: información, conversación, media y soporte."
+
+roles:
+  - name: "Admin"
+    color: "#e74c3c"
+    hoist: true
+    mentionable: false
+    permissions: ["administrator"]
+  - name: "Mod"
+    color: "#e67e22"
+    hoist: true
+    mentionable: true
+    permissions: ["manage_messages", "kick_members", "ban_members", "mute_members"]
+  - name: "Colaborador"
+    color: "#1abc9c"
+    hoist: true
+    mentionable: true
+    permissions: []
+  - name: "Miembro"
+    color: "#3498db"
+    hoist: false
+    mentionable: false
+    permissions: []
+
+categories:
+  - name: "📌 INFORMACIÓN"
+    channels:
+      - name: "👋-bienvenida"
+        type: "text"
+        topic: "Puerta de entrada del servidor"
+      - name: "📜-normas"
+        type: "text"
+        topic: "Normas de la comunidad. Léelas antes de participar."
+      - name: "📢-anuncios"
+        type: "announcement"
+        topic: "Anuncios oficiales"
+
+  - name: "💬 COMUNIDAD"
+    channels:
+      - name: "💬-general"
+        type: "text"
+        topic: "Charla general"
+      - name: "🙋-presentaciones"
+        type: "text"
+        topic: "Preséntate a la comunidad"
+      - name: "🖼️-media"
+        type: "text"
+        topic: "Fotos, vídeos y enlaces interesantes"
+      - name: "🎲-off-topic"
+        type: "text"
+        topic: "Todo lo que no encaja en otros canales"
+
+  - name: "🔊 VOZ"
+    channels:
+      - name: "🔊-sala-general"
+        type: "voice"
+      - name: "🔊-sala-2"
+        type: "voice"
+
+  - name: "🛠️ SOPORTE"
+    channels:
+      - name: "❓-ayuda"
+        type: "text"
+        topic: "Dudas y soporte"
+      - name: "💡-sugerencias"
+        type: "text"
+        topic: "Ideas para mejorar la comunidad"
+
+  - name: "🔒 STAFF"
+    overwrites:
+      - role: "@everyone"
+        view_channel: false
+      - role: "Mod"
+        view_channel: true
+        send_messages: true
+      - role: "Admin"
+        view_channel: true
+        send_messages: true
+    channels:
+      - name: "staff-chat"
+        type: "text"
+        topic: "Solo equipo de moderación"
+      - name: "mod-log"
+        type: "text"
+        topic: "Registro automático de moderación"
+
+starter_messages:
+  - channel: "📜-normas"
+    content: |
+      📜 **NORMAS DEL SERVIDOR**
+
+      1. Respeto ante todo: nada de insultos, acoso ni discriminación.
+      2. Nada de spam ni autopromoción sin permiso del staff.
+      3. Prohibido contenido NSFW o ilegal.
+      4. Usa cada canal para lo que es.
+      5. Si tienes un problema, pide ayuda en ❓-ayuda.
+
+      Incumplir las normas puede suponer avisos, expulsión o baneo. ¡A disfrutar! 🎉
+  - channel: "👋-bienvenida"
+    content: "👋 **¡Bienvenido/a a la comunidad!** Pásate por 📜-normas, preséntate en 🙋-presentaciones y salta a 💬-general. ¡Te estábamos esperando! 🎉"
